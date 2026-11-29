@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atithi Books — Every doctor's shelf starts here</title>
+<meta name="description" content="Medical, dental and nursing books at the best price. Free shipping above ₹3000. From Daryaganj, New Delhi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F0E5; --paper-2:#EFE6D6; --card:#FFFCF6;
+  --ink:#1F1530; --ink-2:#4A4058; --muted:#6E6479;
+  --plum:#4B1C72; --plum-2:#6A2C9C; --plum-deep:#2A0F43;
+  --saffron:#E39B2E; --saffron-soft:#F6DDB0;
+  --line:rgba(31,21,48,.12);
+  --r:18px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:3px;border-radius:6px}
+.serif{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto}
+.hi{font-family:"Tiro Devanagari Hindi",serif}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--plum)}
+
+/* grain */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.35;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0 0.2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- loader ---------- */
+.loader{position:fixed;inset:0;z-index:200;background:var(--plum-deep);display:grid;place-items:center;color:var(--paper)}
+.loader-inner{text-align:center}
+.loader .hi{font-size:clamp(56px,10vw,120px);line-height:1;color:var(--saffron-soft)}
+.loader p{margin-top:14px;letter-spacing:.3em;font-size:12px;text-transform:uppercase;opacity:.7}
+.loader .bar{width:160px;height:2px;background:rgba(255,255,255,.15);margin:22px auto 0;overflow:hidden;border-radius:2px}
+.loader .bar i{display:block;height:100%;width:0;background:var(--saffron)}
+
+/* ---------- top strip + nav ---------- */
+.strip{background:var(--plum-deep);color:#EBDDF7;font-size:13px}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+.strip b{color:var(--saffron-soft);font-weight:600}
+.strip .r{display:flex;gap:22px}
+@media (max-width:760px){.strip .r,.strip .opt{display:none}.strip .wrap{justify-content:center}.logo small{display:none!important}}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(246,240,229,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.01em}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:var(--plum);display:grid;place-items:center;color:var(--saffron-soft);font-size:22px;line-height:1;padding-top:4px}
+.logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.02em;margin-top:-2px}
+.menu{display:flex;gap:24px;font-weight:600;font-size:14.5px}
+.menu a{position:relative;padding:6px 0;color:var(--ink-2);transition:color .2s}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--saffron);transition:right .3s var(--ease)}
+.menu a:hover{color:var(--ink)}.menu a:hover::after{right:0}
+.nav-r{margin-left:auto;display:flex;align-items:center;gap:8px}
+.icon-btn{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;transition:background .2s;position:relative}
+.icon-btn:hover{background:rgba(75,28,114,.08)}
+.icon-btn svg{width:22px;height:22px}
+.badge{position:absolute;top:6px;right:6px;min-width:17px;height:17px;border-radius:9px;background:var(--saffron);color:var(--ink);font-size:10.5px;font-weight:700;display:grid;place-items:center;padding:0 4px}
+@media (max-width:980px){.menu{display:none}}
+.nav{transition:background .4s,color .4s,border-color .4s}
+body.on-dark .nav{background:rgba(42,15,67,.72);color:#F2EAF8;border-color:rgba(255,255,255,.1)}
+body.on-dark .menu a{color:#D9CBE6}body.on-dark .menu a:hover{color:#fff}
+body.on-dark .logo small{color:#B9A9C9}body.on-dark .logo-mark{background:var(--saffron);color:var(--plum-deep)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:72px 0 40px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:calc(100vh - 160px)}
+.hero h1{font-family:Fraunces,serif;font-weight:400;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.03em;margin:18px 0 22px}
+.hero h1 em{font-style:italic;color:var(--plum);font-weight:300}
+.hero h1 .u{position:relative;white-space:nowrap}
+.hero h1 .u svg{position:absolute;left:-2%;bottom:-.08em;width:104%;height:.32em;overflow:visible}
+.hero h1 .u path{stroke:var(--saffron);stroke-width:5;fill:none;stroke-linecap:round}
+.hero .lede{font-size:clamp(16px,1.35vw,19px);color:var(--ink-2);max-width:520px}
+.split-line{display:block;overflow:hidden;padding-bottom:.06em}
+.split-line > span{display:inline-block}
+
+.search{margin-top:32px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 8px 8px 18px;max-width:540px;box-shadow:0 18px 40px -24px rgba(42,15,67,.35)}
+.search svg{width:20px;height:20px;color:var(--muted);flex:none}
+.search input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);padding:10px 4px;outline:none}
+.search input::placeholder{color:#958CA0}
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
+.btn-plum{background:var(--plum);color:#fff}
+.btn-plum:hover{background:var(--plum-2);box-shadow:0 10px 24px -10px rgba(75,28,114,.7)}
+.btn-plum:active{transform:scale(.97)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:13px;color:var(--muted)}
+.chips a{padding:6px 12px;border-radius:99px;border:1px solid var(--line);color:var(--ink-2);font-weight:600;transition:all .2s}
+.chips a:hover{border-color:var(--plum);color:var(--plum);background:rgba(75,28,114,.05)}
+
+.trust{display:flex;gap:28px;margin-top:40px;flex-wrap:wrap}
+.trust div{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--ink-2);line-height:1.3}
+.trust svg{width:22px;height:22px;color:var(--plum);flex:none}
+.trust b{display:block;color:var(--ink);font-size:14.5px}
+
+/* 3D book */
+.stage{position:relative;height:min(640px,72vh);perspective:1800px;perspective-origin:50% 40%}
+.book{--w:220px;--h:300px;--t:46px;--spine:#4B1C72;position:absolute;width:var(--w);height:var(--h);transform-style:preserve-3d;will-change:transform}
+.book .f{position:absolute;inset:0;border-radius:2px 5px 5px 2px;overflow:hidden;background:#fff;backface-visibility:hidden;transform:translateZ(calc(var(--t)/2))}
+.book .f img{width:100%;height:100%;object-fit:cover}
+.book .f::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 2.2%,rgba(0,0,0,0) 5%,rgba(0,0,0,0) 80%,rgba(255,255,255,.12));pointer-events:none}
+.book .b,.book .s,.book .p,.book .tp{backface-visibility:hidden}
+.book .b{position:absolute;inset:0;background:var(--spine);transform:rotateY(180deg) translateZ(calc(var(--t)/2));border-radius:5px 2px 2px 5px}
+.book .s{position:absolute;top:0;left:0;width:var(--t);height:100%;background:var(--spine);transform:rotateY(-90deg) translateZ(calc(var(--t)/2));transform-origin:center;left:calc(50% - var(--t)/2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2));
+  background-image:linear-gradient(90deg,rgba(0,0,0,.25),rgba(255,255,255,.12) 40%,rgba(0,0,0,.2))}
+.book .p{position:absolute;top:3px;height:calc(100% - 6px);width:calc(var(--t) - 4px);left:calc(50% - var(--t)/2 + 2px);transform:rotateY(90deg) translateZ(calc(var(--w)/2 - 3px));
+  background:repeating-linear-gradient(90deg,#f7f2e8 0 1px,#e6dccb 1px 2px)}
+.book .tp{position:absolute;left:3px;width:calc(100% - 6px);height:calc(var(--t) - 4px);top:calc(50% - var(--t)/2 + 2px);transform:rotateX(90deg) translateZ(calc(var(--h)/2 - 3px));
+  background:repeating-linear-gradient(0deg,#f7f2e8 0 1px,#e6dccb 1px 2px)}
+.book .sh{position:absolute;left:8%;right:-6%;bottom:-38px;height:40px;background:radial-gradient(closest-side,rgba(42,15,67,.35),transparent);transform:rotateX(90deg) translateZ(-150px);filter:blur(6px)}
+
+.hero-books{position:absolute;inset:0;transform-style:preserve-3d}
+.hero-books .book:nth-child(1){left:6%;top:24%;--w:190px;--h:262px;--t:38px;--spine:#7B2B2B}
+.hero-books .book:nth-child(2){left:30%;top:6%;--w:236px;--h:318px;--t:52px;--spine:#1D3B6E;z-index:3}
+.hero-books .book:nth-child(3){left:58%;top:22%;--w:200px;--h:272px;--t:44px;--spine:#163A4A}
+.hero-books .book:nth-child(4){left:20%;top:56%;--w:180px;--h:246px;--t:34px;--spine:#5B1E5E}
+.hero-books .book:nth-child(5){left:52%;top:58%;--w:176px;--h:240px;--t:40px;--spine:#284D2F}
+.hero-blob{position:absolute;inset:6% 4% 4% 8%;border-radius:46% 54% 42% 58%/52% 44% 56% 48%;background:radial-gradient(circle at 35% 35%,#E9DAF3,#D8C3EA 55%,#CDB3E3);z-index:-1}
+.price-tag{position:absolute;right:4%;top:6%;background:var(--ink);color:var(--paper);border-radius:14px;padding:12px 16px;font-size:13px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);z-index:5}
+.price-tag b{font-family:Fraunces,serif;font-weight:500;font-size:26px;display:block;line-height:1.1;color:var(--saffron-soft)}
+.price-tag s{opacity:.55;margin-right:6px}
+.stamp{position:absolute;left:2%;bottom:6%;width:118px;height:118px;z-index:5}
+.stamp svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.stamp .c{position:absolute;inset:0;display:grid;place-items:center;font-family:Fraunces,serif;font-size:30px;color:var(--plum)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media (max-width:900px){
+  .hero{padding-top:40px}
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .stage{height:440px;margin-top:10px}
+  .hero-books .book{--w:150px!important;--h:206px!important}
+  .hero-books .book:nth-child(1){left:2%;top:22%}
+  .hero-books .book:nth-child(2){left:30%;top:4%}
+  .hero-books .book:nth-child(3){left:60%;top:22%}
+  .hero-books .book:nth-child(4){left:14%;top:56%}
+  .hero-books .book:nth-child(5){left:50%;top:58%}
+  .stamp{width:90px;height:90px}
+  .hero-books{scale:.8}
+}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;background:var(--paper-2)}
+.marquee .track{display:flex;gap:48px;width:max-content;animation:mq 38s linear infinite}
+.marquee span{font-family:Fraunces,serif;font-size:clamp(24px,3vw,38px);font-weight:300;white-space:nowrap;display:flex;align-items:center;gap:48px;color:var(--ink-2)}
+.marquee span i{width:10px;height:10px;border-radius:50%;background:var(--saffron);display:inline-block}
+.marquee span em{font-style:italic;color:var(--plum)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- section head ---------- */
+.sec{padding:120px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px}
+.sec-head h2{font-family:Fraunces,serif;font-weight:400;font-size:clamp(36px,4.6vw,64px);line-height:1;letter-spacing:-.025em;margin-top:12px}
+.sec-head h2 em{font-style:italic;color:var(--plum);font-weight:300}
+.sec-head p{max-width:380px;color:var(--ink-2)}
+@media (max-width:760px){.sec{padding:80px 0}.sec-head{flex-direction:column;align-items:start}}
+
+/* ---------- journey (signature) ---------- */
+.journey{background:var(--plum-deep);color:#F2EAF8;position:relative;overflow:hidden}
+.journey .pin{height:100vh;position:relative;display:flex;flex-direction:column}
+.journey .top{padding-top:calc(72px + clamp(16px,4vh,48px))}
+.journey .top .eyebrow{color:var(--saffron)}
+.journey .top h2{font-family:Fraunces,serif;font-weight:300;font-size:clamp(30px,3.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin-top:10px;max-width:760px}
+.journey .top h2 em{color:var(--saffron-soft)}
+.j-body{flex:1;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:24px;min-height:0}
+.j-years{position:relative;height:300px}
+.j-year{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center}
+.j-num{font-family:Fraunces,serif;font-weight:300;font-size:clamp(90px,13vw,190px);line-height:.85;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.2px rgba(246,221,176,.75)}
+.j-title{font-family:Fraunces,serif;font-size:clamp(24px,2.4vw,34px);margin-top:10px}
+.j-subj{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.j-subj span{border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:6px 13px;font-size:13.5px;color:#E3D6EE}
+.j-stage{position:relative;height:min(420px,46vh);perspective:1600px}
+.j-set{position:absolute;inset:0;transform-style:preserve-3d}
+.j-set .book{--w:clamp(130px,13vw,190px);--h:calc(var(--w) * 1.36);--t:36px;top:50%;left:50%;margin-left:calc(var(--w) / -2);margin-top:calc(var(--h) / -2)}
+.gen{position:absolute;inset:0;padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.gen small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.gen b{font-family:Fraunces,serif;font-weight:500;font-size:clamp(17px,1.6vw,22px);line-height:1.1}
+.gen i{font-style:normal;font-size:11px;opacity:.7}
+.shelf{position:relative;height:96px;margin-bottom:clamp(20px,4vh,40px)}
+.shelf .row{position:absolute;left:0;right:0;bottom:14px;display:flex;align-items:flex-end;gap:3px;height:80px;padding-left:8px}
+.shelf .plank{position:absolute;left:0;right:0;bottom:0;height:14px;border-radius:2px;background:linear-gradient(#8A5A2B,#5E3A17);box-shadow:0 12px 24px -8px rgba(0,0,0,.6)}
+.spine{width:22px;border-radius:2px 2px 0 0;transform-origin:bottom;background-image:linear-gradient(90deg,rgba(0,0,0,.22),rgba(255,255,255,.14) 45%,rgba(0,0,0,.25));position:relative}
+.spine::before{content:"";position:absolute;left:3px;right:3px;top:12px;height:2px;background:rgba(255,255,255,.45)}
+.shelf-label{position:absolute;right:0;bottom:24px;font-size:13px;color:#C8B6D8;text-align:right}
+.shelf-label b{display:block;font-family:Fraunces,serif;font-size:28px;font-weight:400;color:var(--saffron-soft);line-height:1}
+.j-progress{position:absolute;right:clamp(16px,3vw,40px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:4}
+.j-progress i{width:6px;height:28px;border-radius:4px;background:rgba(255,255,255,.18);overflow:hidden;position:relative}
+.j-progress i::after{content:"";position:absolute;inset:0;background:var(--saffron);transform:scaleY(var(--p,0));transform-origin:top}
+@media (max-width:900px){
+  .j-body{grid-template-columns:1fr;gap:0;align-content:center}
+  .journey .top h2{font-size:26px}
+  .j-years{height:230px}
+  .j-num{font-size:64px}
+  .j-title{font-size:22px;margin-top:4px}
+  .j-subj{margin-top:10px}
+  .j-subj span{font-size:12.5px;padding:5px 11px}
+  .j-stage{height:280px}
+  .shelf{height:84px}
+  .j-set .book{--w:118px}
+  .j-progress{display:none}
+  .shelf-label{display:none}
+}
+
+/* ---------- products ---------- */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(220px,22vw,270px);gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;padding:8px 24px 30px;margin:0 -24px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.prod{scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.prod:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(42,15,67,.45)}
+.prod .cv{position:relative;aspect-ratio:3/3.6;border-radius:12px;background:linear-gradient(160deg,#F1E8DA,#E8DCCB);display:grid;place-items:center;overflow:hidden}
+.prod .cv img{height:84%;width:auto;max-width:80%;object-fit:contain;box-shadow:8px 12px 20px -8px rgba(31,21,48,.45);transition:transform .5s var(--ease);border-radius:2px 4px 4px 2px;background:#fff}
+.prod:hover .cv img{transform:translateY(-6px) rotate(-2deg) scale(1.03)}
+.prod .off{position:absolute;top:10px;left:10px;background:var(--saffron);color:var(--ink);font-size:12px;font-weight:800;border-radius:8px;padding:4px 8px}
+.prod .wish{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:10px;background:rgba(255,252,246,.9);display:grid;place-items:center;opacity:0;transition:opacity .25s}
+.prod:hover .wish,.prod .wish:focus-visible{opacity:1}
+.prod .wish svg{width:18px;height:18px}
+.prod .ed{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--plum);margin-top:14px}
+.prod h3{font-size:15px;font-weight:600;line-height:1.35;margin-top:4px;min-height:2.7em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prod .au{font-size:13px;color:var(--muted);margin-top:2px}
+.prod .row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:14px}
+.prod .pr b{font-family:Fraunces,serif;font-weight:500;font-size:22px}
+.prod .pr s{font-size:13px;color:var(--muted);margin-left:6px}
+.add{width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--paper);display:grid;place-items:center;transition:background .2s,transform .2s}
+.add:hover{background:var(--plum)}
+.add:active{transform:scale(.92)}
+.add svg{width:20px;height:20px}
+.add.done{background:#2E7D4F}
+.rail-ctrl{display:flex;gap:8px}
+.rail-ctrl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;transition:all .2s}
+.rail-ctrl button:hover{background:var(--ink);color:var(--paper)}
+.rail-ctrl svg{width:20px;height:20px}
+
+/* ---------- streams bento ---------- */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:190px;gap:18px}
+.tile{position:relative;border-radius:22px;overflow:hidden;padding:26px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .4s var(--ease)}
+.tile:hover{transform:translateY(-4px)}
+.tile h3{font-family:Fraunces,serif;font-weight:400;font-size:clamp(26px,2.6vw,38px);line-height:1;letter-spacing:-.02em}
+.tile p{font-size:14px;opacity:.8;max-width:260px;margin-top:8px}
+.tile .go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px}
+.tile .go svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+.tile:hover .go svg{transform:translateX(5px)}
+.tile .count{font-size:13px;opacity:.7}
+.t-mbbs{grid-column:span 7;grid-row:span 2;background:var(--plum);color:#fff}
+.t-dental{grid-column:span 5;background:#F3D9B4;color:var(--ink)}
+.t-nurse{grid-column:span 5;background:#D9E5DA;color:#14301E}
+.t-pg{grid-column:span 4;background:var(--ink);color:var(--paper)}
+.t-sci{grid-column:span 4;background:#E7DDF1;color:var(--plum-deep)}
+.t-gen{grid-column:span 4;background:var(--card);border:1px solid var(--line)}
+.t-mbbs .fan{position:absolute;right:-10px;bottom:-30px;width:58%;height:90%;pointer-events:none}
+.t-mbbs .fan img{position:absolute;bottom:0;width:46%;border-radius:3px 6px 6px 3px;box-shadow:-10px 20px 30px -10px rgba(0,0,0,.55);transition:transform .6s var(--ease)}
+.t-mbbs .fan img:nth-child(1){left:4%;transform:rotate(-14deg) translateY(10px)}
+.t-mbbs .fan img:nth-child(2){left:28%;transform:rotate(-2deg);z-index:2}
+.t-mbbs .fan img:nth-child(3){left:52%;transform:rotate(11deg) translateY(14px)}
+.t-mbbs:hover .fan img:nth-child(1){transform:rotate(-20deg) translate(-12px,0)}
+.t-mbbs:hover .fan img:nth-child(2){transform:rotate(-2deg) translateY(-14px)}
+.t-mbbs:hover .fan img:nth-child(3){transform:rotate(17deg) translate(12px,4px)}
+.t-mbbs h3{font-size:clamp(40px,5vw,72px)}
+.t-mbbs .yrs{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;max-width:46%}
+.t-mbbs .yrs a{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;transition:background .2s}
+.t-mbbs .yrs a:hover{background:rgba(255,255,255,.14)}
+@media (max-width:900px){
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .tile{min-height:180px}
+  .t-mbbs{grid-column:span 2;min-height:380px}
+  .t-dental,.t-nurse,.t-pg,.t-sci,.t-gen{grid-column:span 1}
+  .t-mbbs .yrs{max-width:100%}
+  .t-mbbs .fan{width:70%;height:60%}
+}
+@media (max-width:560px){.t-dental,.t-nurse,.t-pg,.t-sci,.t-gen{grid-column:span 2}}
+
+/* ---------- promise ---------- */
+.promise{background:var(--paper-2)}
+.big-quote{font-family:Fraunces,serif;font-weight:300;font-size:clamp(30px,4.2vw,60px);line-height:1.12;letter-spacing:-.02em;max-width:1050px}
+.big-quote .w{opacity:.14;transition:opacity .2s}
+.big-quote em{color:var(--plum);font-style:italic}
+.promises{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:72px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.pc .ic{width:52px;height:52px;border-radius:14px;background:rgba(75,28,114,.08);display:grid;place-items:center;color:var(--plum)}
+.pc .ic svg{width:26px;height:26px}
+.pc h4{font-family:Fraunces,serif;font-weight:500;font-size:22px;margin-top:22px}
+.pc p{font-size:14.5px;color:var(--ink-2);margin-top:6px}
+@media (max-width:900px){.promises{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.promises{grid-template-columns:1fr}}
+
+/* ---------- visit ---------- */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.vcard{border-radius:26px;padding:clamp(28px,4vw,48px);position:relative;overflow:hidden}
+.v1{background:var(--saffron);color:var(--ink)}
+.v1 h3{font-family:Fraunces,serif;font-weight:400;font-size:clamp(34px,4vw,56px);line-height:1;letter-spacing:-.02em}
+.v1 .hi{font-size:clamp(70px,10vw,140px);position:absolute;right:-6px;bottom:-34px;opacity:.16;line-height:1}
+.v1 p{margin-top:18px;max-width:380px;font-size:16px}
+.v1 .addr{margin-top:28px;font-weight:600;line-height:1.6}
+.v1 .btns{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap;position:relative}
+.v1 .btn-plum{background:var(--ink)}
+.v2{background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between}
+.v2 h3{font-family:Fraunces,serif;font-weight:300;font-size:clamp(28px,3vw,42px);line-height:1.1}
+.v2 h3 em{color:var(--saffron-soft)}
+.v2 form{display:flex;gap:8px;margin-top:28px;flex-wrap:wrap}
+.v2 label{width:100%;font-size:13px;color:#BDB3C8;font-weight:600}
+.v2 input{flex:1;min-width:200px;height:52px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;padding:0 16px;font:inherit;font-size:16px}
+.v2 input::placeholder{color:#8F849C}
+.v2 .btn{height:52px;background:var(--saffron);color:var(--ink)}
+.v2 .btn:hover{background:#F0B04F}
+.minis{display:flex;align-items:center;margin:28px 0 8px}
+.minis img{width:74px;height:100px;object-fit:cover;border-radius:3px 5px 5px 3px;box-shadow:-6px 12px 22px -8px rgba(0,0,0,.7);margin-right:-18px;transition:transform .4s var(--ease)}
+.minis img:nth-child(odd){transform:rotate(-6deg)}.minis img:nth-child(even){transform:rotate(5deg) translateY(-6px)}
+.v2:hover .minis img{transform:translateY(-8px) rotate(0)}
+.minis span{margin-left:34px;font-size:13.5px;color:#BDB3C8;line-height:1.4}
+.v2 .note{font-size:13px;color:#9A90A6;margin-top:12px}
+@media (max-width:900px){.visit .wrap{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer{padding:80px 0 34px;border-top:1px solid var(--line)}
+.f-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px}
+.f-grid h5{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.f-grid ul{list-style:none;display:grid;gap:10px;font-size:14.5px}
+.f-grid a{color:var(--ink-2);transition:color .2s}.f-grid a:hover{color:var(--plum)}
+.f-big{font-family:Fraunces,serif;font-weight:300;font-size:clamp(60px,20.5vw,310px);line-height:.85;letter-spacing:-.05em;margin-top:80px;overflow:hidden;color:var(--plum);white-space:nowrap}
+.f-big em{font-style:italic;color:var(--saffron)}
+.f-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media (max-width:820px){.f-grid{grid-template-columns:1fr 1fr}}
+
+/* toast */
+.toast{visibility:hidden}.toast.show{visibility:visible}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,calc(100% + 40px));background:var(--ink);color:var(--paper);padding:14px 18px;border-radius:14px;display:flex;gap:12px;align-items:center;z-index:120;font-size:14.5px;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);transition:transform .45s var(--ease)}
+.toast.show{transform:translate(-50%,0)}
+.toast img{width:34px;height:44px;object-fit:cover;border-radius:3px}
+.toast b{color:var(--saffron-soft)}
+
+/* preview ribbon */
+.preview-pill{position:fixed;right:16px;bottom:16px;z-index:110;background:rgba(31,21,48,.9);color:#EADFF5;font-size:12px;padding:8px 12px;border-radius:99px;letter-spacing:.04em}
+.preview-pill b{color:var(--saffron-soft)}
+
+.reveal{opacity:0;transform:translateY(30px)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  .big-quote .w{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <div class="hi">अतिथि</div>
+    <p>Atithi Books · Daryaganj</p>
+    <div class="bar"><i></i></div>
+  </div>
+</div>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Free shipping on orders above <b>₹3,000</b><span class="opt"> · Delhi &amp; NCR in 2–4 days</span></span>
+    <div class="r"><a href="#">Track your order</a><a href="#">Seller login</a><a href="tel:+917835970970">+91 78359 70970</a></div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Atithi Books home">
+      <span class="logo-mark hi">अ</span>
+      <span>Atithi Books<small>Medical books at real prices</small></span>
+    </a>
+    <nav class="menu" aria-label="Primary">
+      <a href="#journey">MBBS</a>
+      <a href="#streams">Dental</a>
+      <a href="#streams">Nursing</a>
+      <a href="#streams">PGMEE 2026</a>
+      <a href="#new">New Arrivals</a>
+    </nav>
+    <div class="nav-r">
+      <button class="icon-btn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+      <button class="icon-btn" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow h-in">Daryaganj · New Delhi</span>
+      <h1>
+        <span class="split-line"><span>Every doctor's</span></span>
+        <span class="split-line"><span>shelf <em>starts</em></span></span>
+        <span class="split-line"><span><span class="u">right here.<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path id="uline" d="M4 14 C 80 4, 200 4, 296 12"/></svg></span></span></span>
+      </h1>
+      <p class="lede h-in">MBBS, Dental, Nursing and PG prep. Thousands of medical titles from India's top publishers, at prices that actually help a student.</p>
+      <form class="search h-in" role="search" onsubmit="event.preventDefault()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="q" class="sr" style="position:absolute;left:-9999px">Search books</label>
+        <input id="q" type="search" placeholder="Search “KD Tripathi”, “Davidson”, “Anatomy”…" autocomplete="off">
+        <button class="btn btn-plum" type="submit">Search</button>
+      </form>
+      <div class="chips h-in"><span style="padding:6px 0">Popular:</span><a href="#">Davidson 25th</a><a href="#">First Aid USMLE</a><a href="#">Robbins</a><a href="#">PGMEE 2026</a></div>
+      <div class="trust h-in">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><span><b>Free shipping</b>above ₹3,000</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span><b>100% original</b>publisher editions</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg><span><b>Cash on delivery</b>on select books</span></div>
+      </div>
+    </div>
+
+    <div class="stage" id="heroStage">
+      <div class="hero-blob"></div>
+      <div class="hero-books" id="heroBooks">
+        <div class="book"><div class="f"><img src="img/surgery.jpg" alt="Bedside Clinics in Surgery by Makhan Lal Saha"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        <div class="book"><div class="f"><img src="img/davidson.jpg" alt="Davidson's Principles and Practice of Medicine, 25th edition"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        <div class="book"><div class="f"><img src="img/kdt.jpg" alt="KD Tripathi Essentials of Medical Pharmacology"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        <div class="book"><div class="f"><img src="img/micro.jpg" alt="Essentials of Medical Microbiology by Sastry"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        <div class="book"><div class="f"><img src="img/patho.jpg" alt="Exam Preparatory Manual Pathology by Ramadas Nayak"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+      </div>
+      <div class="price-tag"><span>Davidson 25th Ed.</span><b><s style="font-size:14px">₹3,225</s>₹2,322</b><span style="color:var(--saffron-soft)">28% off · Most popular</span></div>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="60" cy="60" r="58" fill="#F6F0E5" stroke="#4B1C72" stroke-width="1.5"/><text font-family="Manrope" font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#4B1C72"><textPath href="#circ">NEW ARRIVALS 2026 · NEW ARRIVALS 2026 ·</textPath></text></svg>
+        <span class="c">✦</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Anatomy <i></i> <em>Physiology</em> <i></i> Biochemistry <i></i> <em>Pathology</em> <i></i> Pharmacology <i></i> <em>Microbiology</em> <i></i> Forensic Medicine <i></i> <em>Ophthalmology</em> <i></i> ENT <i></i> <em>Surgery</em> <i></i> Medicine <i></i> <em>Obstetrics</em> <i></i></span>
+    <span>Anatomy <i></i> <em>Physiology</em> <i></i> Biochemistry <i></i> <em>Pathology</em> <i></i> Pharmacology <i></i> <em>Microbiology</em> <i></i> Forensic Medicine <i></i> <em>Ophthalmology</em> <i></i> ENT <i></i> <em>Surgery</em> <i></i> Medicine <i></i> <em>Obstetrics</em> <i></i></span>
+  </div>
+</div>
+
+<!-- JOURNEY -->
+<section class="journey" id="journey" aria-label="The MBBS journey">
+  <div class="pin">
+    <div class="wrap top">
+      <span class="eyebrow">The MBBS journey</span>
+      <h2>Five years. One shelf. <em>We've stocked every step of it.</em></h2>
+    </div>
+    <div class="wrap j-body">
+      <div class="j-years" id="jYears">
+        <div class="j-year"><div class="j-num">01</div><div class="j-title">First year: the foundations</div><div class="j-subj"><span>Anatomy</span><span>Physiology</span><span>Biochemistry</span></div></div>
+        <div class="j-year"><div class="j-num">02</div><div class="j-title">Second year: how disease works</div><div class="j-subj"><span>Pathology</span><span>Pharmacology</span><span>Microbiology</span><span>Forensic Medicine</span></div></div>
+        <div class="j-year"><div class="j-num">03</div><div class="j-title">Third year: eyes, ears, community</div><div class="j-subj"><span>Ophthalmology</span><span>ENT</span><span>Community Medicine</span></div></div>
+        <div class="j-year"><div class="j-num">04</div><div class="j-title">Final year: the big four</div><div class="j-subj"><span>Medicine</span><span>Surgery</span><span>Obstetrics</span><span>Pediatrics</span></div></div>
+        <div class="j-year"><div class="j-num">PG</div><div class="j-title">And then, the PG race</div><div class="j-subj"><span>PGMEE 2026</span><span>USMLE</span><span>Exam manuals</span></div></div>
+      </div>
+      <div class="j-stage" id="jStage">
+        <div class="j-set">
+          <div class="book" style="--spine:#7A1F2B"><div class="f"><img src="img/cunningham.jpg" alt="Cunningham's Manual of Practical Anatomy"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#1F4E79"><div class="f"><img src="img/akjain.jpg" alt="AK Jain Textbook of Physiology" style="object-position:0% 50%"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#24486A"><div class="f"><img src="img/physio.jpg" alt="Essentials of Medical Physiology by Sembulingam"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        </div>
+        <div class="j-set">
+          <div class="book" style="--spine:#2B3E7A"><div class="f"><img src="img/patho.jpg" alt="Pathology by Ramadas Nayak"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#163A4A"><div class="f"><img src="img/kdt.jpg" alt="KD Tripathi Pharmacology"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#5B1E5E"><div class="f"><img src="img/micro.jpg" alt="Sastry Microbiology"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        </div>
+        <div class="j-set">
+          <div class="book" style="--spine:#0F5C5C"><div class="f"><div class="gen" style="background:linear-gradient(150deg,#137272,#0B4646)"><small>3rd year</small><b>Ophthal&shy;mology</b><i>Browse 120+ titles</i></div></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#8A4A12"><div class="f"><div class="gen" style="background:linear-gradient(150deg,#B5651D,#7A3F0E)"><small>3rd year</small><b>ENT</b><i>Browse 80+ titles</i></div></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#3D4F1E"><div class="f"><div class="gen" style="background:linear-gradient(150deg,#56702A,#34451A)"><small>3rd year</small><b>Community Medicine</b><i>PSM essentials</i></div></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        </div>
+        <div class="j-set">
+          <div class="book" style="--spine:#1D3B6E"><div class="f"><img src="img/davidson.jpg" alt="Davidson's Medicine"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#7B2B2B"><div class="f"><img src="img/surgery.jpg" alt="Bedside Clinics in Surgery"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#7A2E55"><div class="f"><img src="img/jeffcoate.jpg" alt="Jeffcoate's Principles of Gynaecology"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        </div>
+        <div class="j-set">
+          <div class="book" style="--spine:#8B1D1D"><div class="f"><img src="img/usmle.jpg" alt="First Aid for the USMLE Step 1"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#26466B"><div class="f"><img src="img/shortcases.jpg" alt="Short Cases in Clinical Medicine"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+          <div class="book" style="--spine:#2B5A3A"><div class="f"><img src="img/ortho.jpg" alt="Essential Orthopedics by Varshney"></div><div class="s"></div><div class="p"></div><div class="tp"></div><div class="b"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap shelf">
+      <div class="row" id="shelfRow"></div>
+      <div class="plank"></div>
+      <div class="shelf-label"><b id="shelfCount">0</b>books on your shelf</div>
+    </div>
+    <div class="j-progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section class="sec" id="new">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Fresh off the press</span><h2>New arrivals, <em>2026–27</em></h2></div>
+      <div class="rail-ctrl">
+        <button aria-label="Scroll left" data-dir="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button aria-label="Scroll right" data-dir="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="rail"></div>
+  </div>
+</section>
+
+<!-- STREAMS -->
+<section class="sec" id="streams" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="eyebrow">Shop by stream</span><h2>Whatever you're <em>becoming</em></h2></div>
+      <p>From first-year anatomy to the final PG mock: organised by course, year and subject, the way you actually study.</p>
+    </div>
+    <div class="bento">
+      <div class="tile t-mbbs reveal">
+        <div>
+          <span class="count">1st year → Final year</span>
+          <h3 style="margin-top:10px">MBBS</h3>
+          <div class="yrs"><a href="#">1st Year</a><a href="#">2nd Year</a><a href="#">3rd Year</a><a href="#">Final Year</a></div>
+        </div>
+        <a href="#" class="go" style="position:relative;z-index:2">Explore MBBS <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="fan" aria-hidden="true"><img src="img/akjain.jpg" alt=""><img src="img/davidson.jpg" alt=""><img src="img/kdt.jpg" alt=""></div>
+      </div>
+      <a href="#" class="tile t-dental reveal"><div><span class="count">BDS · MDS · Dental PGMEE</span><h3 style="margin-top:8px">Dental Science</h3></div><span class="go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a href="#" class="tile t-nurse reveal"><div><span class="count">B.Sc · GNM · Post B.Sc · Staff Nurse</span><h3 style="margin-top:8px">Nursing</h3></div><span class="go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a href="#" class="tile t-pg reveal"><div><span class="count" style="color:var(--saffron-soft)">Exam season</span><h3 style="margin-top:8px">PGMEE 2026</h3><p>Manuals, solved papers, One Touch series.</p></div><span class="go">Start prepping <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a href="#" class="tile t-sci reveal"><div><span class="count">Cardiology · Oncology · ICU · more</span><h3 style="margin-top:8px">Medical Science</h3></div><span class="go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a href="#" class="tile t-gen reveal"><div><span class="count">Pharmacy · Physio · Veterinary · Engineering</span><h3 style="margin-top:8px">Everything else</h3></div><span class="go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section class="sec promise">
+  <div class="wrap">
+    <span class="eyebrow">Atithi Devo Bhava</span>
+    <p class="big-quote" id="quote" style="margin-top:22px">In Hindi, <em>atithi</em> means guest. We run our store the same way: the right edition, a fair price, packed with care and at your hostel door before your exam.</p>
+    <div class="promises">
+      <div class="pc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>Only originals</h4><p>Genuine publisher editions from Jaypee, CBS, Elsevier, Wolters Kluwer, Thieme and more.</p></div>
+      <div class="pc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12 12 20l-8-8V4h8z"/><circle cx="8.5" cy="8.5" r="1.5"/></svg></div><h4>Real discounts</h4><p>15–30% off MRP on the books you actually need, not just the ones nobody buys.</p></div>
+      <div class="pc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></div><h4>Fast to your door</h4><p>2–4 days in Delhi &amp; NCR, 4–7 working days across India. Free above ₹3,000.</p></div>
+      <div class="pc reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h4>Talk to a human</h4><p>Not sure which edition your college follows? Call or WhatsApp us and we'll tell you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec visit">
+  <div class="wrap">
+    <div class="vcard v1 reveal">
+      <span class="eyebrow" style="color:var(--ink)">Visit the store</span>
+      <h3 style="margin-top:14px">Come say hi in Daryaganj.</h3>
+      <p>Right in the heart of Delhi's book market. Browse the shelves, flip the pages, take it home the same day.</p>
+      <div class="addr">2/25, 1st Floor, Arun House<br>Ansari Road, Daryaganj<br>New Delhi 110002</div>
+      <div class="btns">
+        <a class="btn btn-plum" href="tel:+917835970970">Call +91 78359 70970</a>
+        <a class="btn btn-ghost" href="#">Get directions</a>
+      </div>
+      <div class="hi" aria-hidden="true">अतिथि</div>
+    </div>
+    <div class="vcard v2 reveal">
+      <h3>Get a ping when the <em>new edition</em> of your book lands.</h3>
+      <div class="minis" aria-hidden="true"><img src="img/kdt.jpg" alt=""><img src="img/physio.jpg" alt=""><img src="img/micro.jpg" alt=""><img src="img/usmle.jpg" alt=""><span>+ new editions<br>every week</span></div>
+      <div>
+        <form onsubmit="event.preventDefault();this.querySelector('button').textContent='You\'re on the list ✓'">
+          <label for="em">Your email or WhatsApp number</label>
+          <input id="em" placeholder="you@college.edu or 98xxxxxx10">
+          <button class="btn" type="submit">Notify me</button>
+        </form>
+        <p class="note">One message per new edition. No spam, promise.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#" class="logo"><span class="logo-mark hi">अ</span><span>Atithi Books<small>Medical books at real prices</small></span></a>
+        <p style="margin-top:18px;color:var(--ink-2);max-width:300px;font-size:14.5px">admin@atithibooks.com<br>+91 78359 70970</p>
+      </div>
+      <div><h5>Shop</h5><ul><li><a href="#">MBBS</a></li><li><a href="#">Dental</a></li><li><a href="#">Nursing</a></li><li><a href="#">PGMEE 2026</a></li><li><a href="#">New Arrivals</a></li></ul></div>
+      <div><h5>Help</h5><ul><li><a href="#">Track your order</a></li><li><a href="#">Shipping policy</a></li><li><a href="#">Returns &amp; cancellation</a></li><li><a href="#">Contact us</a></li></ul></div>
+      <div><h5>Account</h5><ul><li><a href="#">My account</a></li><li><a href="#">Wishlist</a></li><li><a href="#">Customer reviews</a></li><li><a href="#">Seller login</a></li></ul></div>
+    </div>
+    <div class="f-big serif">Atithi <em>Books</em></div>
+    <div class="f-bottom"><span>© 2026 Atithi Books, New Delhi</span><span>Design preview · not the live store</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="preview-pill"><b>Preview</b> · redesign concept</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+/* ---------- product data (prices from atithibooks.com, Nov 2026) ---------- */
+const products = [
+  ["davidson","Davidson's Principles & Practice of Medicine","Ralston, Penman et al.","25th Ed · 2026",2322,3225],
+  ["kdt","Essentials of Medical Pharmacology","KD Tripathi","10th Ed · 2027",1516,1895],
+  ["usmle","First Aid for the USMLE Step 1","Le, Bhushan","36th Ed · 2026",2113,2895],
+  ["micro","Essentials of Medical Microbiology","Apurba S Sastry, Sandhya Bhat","5th Ed · 2027",1276,1595],
+  ["physio","Essentials of Medical Physiology","K Sembulingam, Prema Sembulingam","11th Ed · 2027",1502,1925],
+  ["patho","Exam Preparatory Manual: Pathology","Ramadas Nayak","6th Ed · 2026",1600,1995],
+  ["obs","Textbook of Obstetrics","JB Sharma","4th Ed · 2026",3350,3950],
+  ["surgery","Bedside Clinics in Surgery","Makhan Lal Saha","5th Ed · 2026",1356,1695],
+  ["peds","PG Textbook of Pediatrics (3 vols)","Piyush Gupta","4th Ed · 2027",6704,8595],
+  ["jeffcoate","Jeffcoate's Principles of Gynaecology","Muralidhar V Pai","10th Ed · 2026",4676,5995],
+  ["cunningham","Cunningham's Manual of Practical Anatomy (3 vols)","","17th Ed · 2026",2000,2385],
+  ["diabetes","RSSDI Textbook of Diabetes Mellitus","Banshi Saboo","6th Ed · 2026",4000,5000],
+];
+const inr = n => "₹" + n.toLocaleString("en-IN");
+const rail = document.getElementById("rail");
+rail.innerHTML = products.map(([img,t,a,ed,p,m]) => `
+  <article class="prod">
+    <div class="cv"><span class="off">${Math.round((1-p/m)*100)}% off</span>
+      <button class="wish" aria-label="Add ${t} to wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+      <img src="img/${img}.jpg" alt="${t}" loading="lazy"></div>
+    <div class="ed">${ed}</div>
+    <h3>${t}</h3>
+    <div class="au">${a || "&nbsp;"}</div>
+    <div class="row"><div class="pr"><b>${inr(p)}</b><s>${inr(m)}</s></div>
+      <button class="add" data-img="${img}" data-t="${t}" aria-label="Add ${t} to cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
+  </article>`).join("");
+
+document.querySelectorAll(".rail-ctrl button").forEach(b => b.onclick = () => rail.scrollBy({left: b.dataset.dir * 300, behavior: "smooth"}));
+
+let cart = 0, toastT;
+const toast = document.getElementById("toast");
+rail.addEventListener("click", e => {
+  const b = e.target.closest(".add"); if (!b) return;
+  cart++; document.getElementById("cartCount").textContent = cart;
+  b.classList.add("done"); b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>';
+  toast.innerHTML = `<img src="img/${b.dataset.img}.jpg" alt=""><span><b>Added to cart</b><br>${b.dataset.t}</span>`;
+  toast.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove("show"), 2400);
+  gsap.fromTo("#cartCount", {scale: 1.6}, {scale: 1, duration: .5, ease: "back.out(3)"});
+});
+
+/* cover face last in DOM so it paints on top even if 3D gets flattened */
+document.querySelectorAll(".book").forEach(b => b.appendChild(b.querySelector(".f")));
+
+/* ---------- shelf spines ---------- */
+const spineColors = ["#7A1F2B","#1F4E79","#24486A","#B08A3E","#2B3E7A","#163A4A","#5B1E5E","#6B2C2C","#0F5C5C","#8A4A12","#3D4F1E","#4B1C72","#1D3B6E","#7B2B2B","#7A2E55","#2B5A3A","#8B1D1D","#26466B","#2B5A3A","#C08B2C","#3F2A5C","#5C6B2A"];
+const perYear = [7,8,6,9,10]; // spines added per stage
+const shelf = document.getElementById("shelfRow");
+let idx = 0;
+perYear.forEach((n, y) => { for (let i = 0; i < n; i++) {
+  const s = document.createElement("div"); s.className = "spine"; s.dataset.y = y;
+  s.style.height = (54 + ((idx * 37) % 26)) + "px"; s.style.width = (16 + ((idx * 13) % 12)) + "px";
+  s.style.backgroundColor = spineColors[idx % spineColors.length]; shelf.appendChild(s); idx++;
+}});
+
+/* ---------- motion ---------- */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+gsap.registerPlugin(ScrollTrigger);
+
+let lenis;
+if (!reduce && window.Lenis) {
+  lenis = new Lenis({ lerp: .1 });
+  lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+
+const heroBooks = gsap.utils.toArray("#heroBooks .book");
+const base = [[-18,24,-6],[-24,-14,4],[-30,-26,-4],[-14,30,8],[-22,-20,-8]];
+heroBooks.forEach((b, i) => gsap.set(b, { rotateY: base[i][1], rotateX: 8, rotateZ: base[i][2] }));
+
+// loader → hero intro
+const intro = gsap.timeline({ delay: .1 });
+intro.to(".loader .bar i", { width: "100%", duration: reduce ? 0 : .9, ease: "power2.inOut" })
+  .to(".loader", { yPercent: -100, duration: reduce ? 0 : .9, ease: "expo.inOut" })
+  .set(".loader", { display: "none" })
+  .from(".hero h1 .split-line > span", { yPercent: 110, duration: 1.1, stagger: .09, ease: "expo.out" }, "-=.45")
+  .from(".h-in", { y: 24, opacity: 0, duration: .8, stagger: .07, ease: "power3.out" }, "-=.8")
+  .from("#uline", { attr: { "stroke-dasharray": "0 400" }, duration: .9, ease: "power2.out" }, "-=.6")
+  .from(heroBooks, { yPercent: 260, duration: 1.4, stagger: .08, ease: "expo.out" }, "-=1.2")
+  .from(".price-tag,.stamp", { scale: .6, opacity: 0, duration: .7, stagger: .1, ease: "back.out(2)" }, "-=.6");
+document.getElementById("uline").setAttribute("stroke-dasharray", "400 400");
+
+// hero books: idle float (y) + pointer tilt (container) + scroll scatter (container y, book rotateZ)
+if (!reduce) {
+  heroBooks.forEach((b, i) => gsap.to(b, { y: "+=" + (10 + i * 3), duration: 2.6 + i * .35, yoyo: true, repeat: -1, ease: "sine.inOut", delay: i * .2 }));
+  const books = document.getElementById("heroBooks");
+  const qx = gsap.quickTo(books, "rotationY", { duration: 1, ease: "power3" });
+  const qy = gsap.quickTo(books, "rotationX", { duration: 1, ease: "power3" });
+  window.addEventListener("pointermove", e => {
+    qx((e.clientX / innerWidth - .5) * 18);
+    qy(-(e.clientY / innerHeight - .5) * 12);
+  });
+  const st = { trigger: ".hero", start: "top top", end: "bottom top", scrub: 1 };
+  gsap.to("#heroStage", { scrollTrigger: st, y: -160, ease: "none" });
+  if (innerWidth > 900) gsap.to(heroBooks, { scrollTrigger: st, rotateZ: (i) => base[i][2] * 4, ease: "none" });
+}
+
+// marquee speed with scroll velocity
+ScrollTrigger.create({ onUpdate: self => {
+  const v = gsap.utils.clamp(-6, 6, self.getVelocity() / 300);
+  gsap.to(".marquee .track", { skewX: -v, duration: .4, overwrite: true });
+}});
+
+// reveals
+gsap.utils.toArray(".reveal").forEach(el => {
+  gsap.to(el, { y: 0, opacity: 1, duration: 1, ease: "expo.out", scrollTrigger: { trigger: el, start: "top 88%" } });
+});
+
+// quote word-by-word light up
+const q = document.getElementById("quote");
+(function splitWords(node){
+  [...node.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(w => {
+        if (!w.trim()) { frag.appendChild(document.createTextNode(w)); return; }
+        const s = document.createElement("span"); s.className = "w"; s.textContent = w; frag.appendChild(s);
+      });
+      n.replaceWith(frag);
+    } else splitWords(n);
+  });
+})(q);
+gsap.to("#quote .w", { opacity: 1, stagger: .1, ease: "none",
+  scrollTrigger: { trigger: "#quote", start: "top 80%", end: "bottom 45%", scrub: true } });
+
+/* ---------- the journey (pinned, signature) ---------- */
+const years = gsap.utils.toArray(".j-year");
+const sets = gsap.utils.toArray(".j-set");
+const bars = gsap.utils.toArray(".j-progress i");
+const spines = gsap.utils.toArray(".spine");
+const shelfCount = document.getElementById("shelfCount");
+const N = years.length;
+
+const fan = (set, mobile) => {
+  const bk = set.querySelectorAll(".book");
+  const sp = mobile ? 70 : 110;
+  return [
+    { el: bk[0], x: -sp, z: -60, rotateY: 32, rotateZ: -6 },
+    { el: bk[1], x: 0,   z: 40,  rotateY: -14, rotateZ: 0 },
+    { el: bk[2], x: sp,  z: -60, rotateY: -38, rotateZ: 6 },
+  ];
+};
+
+const mm = gsap.matchMedia();
+mm.add({ isMobile: "(max-width: 900px)", isDesktop: "(min-width: 901px)", reduce: "(prefers-reduced-motion: reduce)" }, ctx => {
+  const { isMobile } = ctx.conditions;
+  gsap.set(years, { autoAlpha: 0, y: 40 });
+  gsap.set(years[0], { autoAlpha: 1, y: 0 });
+  gsap.set(spines, { scaleY: 0, autoAlpha: 0 });
+  sets.forEach((s, i) => fan(s, isMobile).forEach(o => gsap.set(o.el, {
+    x: o.x, z: o.z, rotateY: o.rotateY, rotateZ: o.rotateZ, rotateX: 6,
+    y: i === 0 ? 0 : 320, autoAlpha: i === 0 ? 1 : 0
+  })));
+
+  const tl = gsap.timeline({ defaults: { ease: "power2.inOut" },
+    scrollTrigger: { trigger: "#journey", start: "top top", end: () => "+=" + innerHeight * (N + .6), pin: ".journey .pin", scrub: .8, anticipatePin: 1,
+      onUpdate: self => {
+        const p = self.progress * N;
+        bars.forEach((b, i) => b.style.setProperty("--p", gsap.utils.clamp(0, 1, p - i)));
+      } } });
+
+  for (let i = 0; i < N; i++) {
+    const cur = sets[i].querySelectorAll(".book");
+    const mySpines = spines.filter(s => +s.dataset.y === i);
+    tl.to({}, { duration: 1 }); // hold: read the year
+    if (i === N - 1) { // last stage: books stay, shelf completes
+      tl.to(mySpines, { scaleY: 1, autoAlpha: 1, duration: .4, stagger: .04, ease: "back.out(2)" });
+      break;
+    }
+    // this year's books drop onto the shelf
+    tl.to(cur, { y: isMobile ? 240 : 340, scale: .3, rotateX: 60, autoAlpha: 0, duration: .45, stagger: .05, ease: "power2.in" })
+      .to(mySpines, { scaleY: 1, autoAlpha: 1, duration: .25, stagger: .03, ease: "back.out(2)" }, "-=.15");
+    if (i < N - 1) {
+      const nxt = sets[i + 1].querySelectorAll(".book");
+      tl.to(years[i], { autoAlpha: 0, y: -30, duration: .25 }, "<-.3")
+        .to(years[i + 1], { autoAlpha: 1, y: 0, duration: .3 }, ">")
+        .fromTo(nxt, { y: 60, z: -700, rotateY: -70, autoAlpha: 0 },
+          { y: 0, z: (k) => fan(sets[i + 1], isMobile)[k].z, rotateY: (k) => fan(sets[i + 1], isMobile)[k].rotateY, autoAlpha: 1, duration: .5, stagger: .06, ease: "power3.out" }, "<");
+    }
+  }
+  tl.to({}, { duration: .4 });
+  // keep counter in sync when scrubbing backwards
+  tl.eventCallback("onUpdate", () => {
+    shelfCount.textContent = spines.filter(s => gsap.getProperty(s, "scaleY") > .5).length;
+  });
+});
+
+ScrollTrigger.create({ trigger: "#journey", start: "top 72px", end: "bottom 72px", toggleClass: { targets: "body", className: "on-dark" } });
+
+// subtle hover tilt on journey books (desktop)
+if (!reduce && matchMedia("(hover:hover)").matches) {
+  const st = document.getElementById("jStage");
+  st.addEventListener("pointermove", e => {
+    const r = st.getBoundingClientRect();
+    gsap.to(".j-set", { rotateY: ((e.clientX - r.left) / r.width - .5) * 16, rotateX: -((e.clientY - r.top) / r.height - .5) * 10, duration: .8, ease: "power3" });
+  });
+  st.addEventListener("pointerleave", () => gsap.to(".j-set", { rotateY: 0, rotateX: 0, duration: 1 }));
+}
+
+window.addEventListener("load", () => ScrollTrigger.refresh());
+</script>
+</body>
+</html>
