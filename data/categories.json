@@ -1,0 +1,76 @@
+[
+ {
+  "id": "mbbs",
+  "name": "MBBS",
+  "icon": "stethoscope",
+  "blurb": "1st year to final year",
+  "subjects": [
+   "Anatomy",
+   "Physiology",
+   "Biochemistry",
+   "Pathology",
+   "Pharmacology",
+   "Microbiology",
+   "Forensic Medicine",
+   "Community Medicine",
+   "ENT",
+   "Ophthalmology",
+   "Medicine",
+   "Surgery",
+   "Obstetrics & Gynaecology",
+   "Pediatrics"
+  ]
+ },
+ {
+  "id": "pg",
+  "name": "PG Entrance",
+  "icon": "school",
+  "blurb": "NEET-PG & INI-CET",
+  "subjects": [
+   "NEET-PG",
+   "INI-CET"
+  ]
+ },
+ {
+  "id": "dental",
+  "name": "Dental",
+  "icon": "dentistry",
+  "blurb": "BDS & MDS",
+  "subjects": [
+   "Oral Pathology",
+   "Operative Dentistry",
+   "Orthodontics"
+  ]
+ },
+ {
+  "id": "nursing",
+  "name": "Nursing",
+  "icon": "vaccines",
+  "blurb": "B.Sc & GNM",
+  "subjects": [
+   "Nursing Foundation",
+   "Medical-Surgical Nursing",
+   "Midwifery"
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "name": "Pharmacy",
+  "icon": "medication",
+  "blurb": "B.Pharm, D.Pharm",
+  "subjects": [
+   "Pharmaceutics",
+   "Pharmacognosy"
+  ]
+ },
+ {
+  "id": "physio",
+  "name": "Physiotherapy",
+  "icon": "physical_therapy",
+  "blurb": "BPT & MPT",
+  "subjects": [
+   "Exercise Therapy",
+   "Orthopaedics"
+  ]
+ }
+]

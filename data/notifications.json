@@ -1,0 +1,34 @@
+[
+ {
+  "id": "n1",
+  "type": "order",
+  "title": "Your order has shipped",
+  "body": "Order MC48213 is on its way with SwiftShip Logistics.",
+  "hoursAgo": 3,
+  "go": "/order/MC48213"
+ },
+ {
+  "id": "n2",
+  "type": "offer",
+  "title": "NEET-PG week: up to 30% off",
+  "body": "Rapid reviews and Q-banks for PG entrance, this week only.",
+  "hoursAgo": 20,
+  "go": "/category/pg"
+ },
+ {
+  "id": "n3",
+  "type": "new",
+  "title": "New edition in stock",
+  "body": "Pharmacology for Students, 10th edition (2027) is now available.",
+  "hoursAgo": 52,
+  "go": "/book/b06"
+ },
+ {
+  "id": "n4",
+  "type": "order",
+  "title": "Delivered",
+  "body": "Order MC47102 was delivered. Happy studying!",
+  "hoursAgo": 170,
+  "go": "/order/MC47102"
+ }
+]

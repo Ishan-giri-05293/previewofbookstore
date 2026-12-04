@@ -1,0 +1,792 @@
+[
+ {
+  "id": "b01",
+  "title": "Essentials of Human Anatomy",
+  "author": "Dr. Ananya Rao",
+  "publisher": "Lotus Medical Press",
+  "category": "mbbs",
+  "subject": "Anatomy",
+  "edition": 9,
+  "year": 2026,
+  "isbn": "978-0-52445-254-6",
+  "mrp": 1450,
+  "price": 1131,
+  "stock": 40,
+  "pages": 1120,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.6,
+  "ratings": 188,
+  "tags": [
+   "featured",
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#0E5E6F",
+   "c2": "#F2C14E",
+   "motif": "rings"
+  },
+  "description": "Essentials of Human Anatomy covers anatomy the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 9th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b02",
+  "title": "Clinical Anatomy Atlas",
+  "author": "Prof. Arjun Malhotra",
+  "publisher": "Meridian Health Books",
+  "category": "mbbs",
+  "subject": "Anatomy",
+  "edition": 4,
+  "year": 2025,
+  "isbn": "978-0-80239-196-5",
+  "mrp": 2200,
+  "price": 1804,
+  "stock": 12,
+  "pages": 640,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.5,
+  "ratings": 1079,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#7A2E3B",
+   "c2": "#F4D6C6",
+   "motif": "stripes"
+  },
+  "description": "Clinical Anatomy Atlas covers anatomy the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 4th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b03",
+  "title": "Textbook of Medical Physiology",
+  "author": "Dr. Meera Iyer",
+  "publisher": "Banyan Academic",
+  "category": "mbbs",
+  "subject": "Physiology",
+  "edition": 11,
+  "year": 2026,
+  "isbn": "978-0-38140-138-1",
+  "mrp": 1395,
+  "price": 1116,
+  "stock": 55,
+  "pages": 1040,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 183,
+  "tags": [
+   "featured",
+   "new"
+  ],
+  "cover": {
+   "c1": "#23395B",
+   "c2": "#9BD1E5",
+   "motif": "grid"
+  },
+  "description": "Textbook of Medical Physiology covers physiology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 11th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b04",
+  "title": "Biochemistry Made Clear",
+  "author": "Dr. Kavita Nair",
+  "publisher": "Cedar & Quill Medical",
+  "category": "mbbs",
+  "subject": "Biochemistry",
+  "edition": 6,
+  "year": 2026,
+  "isbn": "978-0-41544-192-8",
+  "mrp": 995,
+  "price": 846,
+  "stock": 30,
+  "pages": 720,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 1733,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#3E5641",
+   "c2": "#E9C46A",
+   "motif": "arc"
+  },
+  "description": "Biochemistry Made Clear covers biochemistry the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 6th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b05",
+  "title": "Robust Pathology Review",
+  "author": "Dr. Vikram Sethi",
+  "publisher": "Indus Scholar Publishing",
+  "category": "mbbs",
+  "subject": "Pathology",
+  "edition": 5,
+  "year": 2026,
+  "isbn": "978-0-84115-226-3",
+  "mrp": 1795,
+  "price": 1346,
+  "stock": 8,
+  "pages": 980,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.5,
+  "ratings": 1233,
+  "tags": [
+   "featured",
+   "new",
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#5B3A70",
+   "c2": "#F1E3F3",
+   "motif": "dots"
+  },
+  "description": "Robust Pathology Review covers pathology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 5th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b06",
+  "title": "Pharmacology for Students",
+  "author": "Dr. Rohan Kapoor",
+  "publisher": "Lotus Medical Press",
+  "category": "mbbs",
+  "subject": "Pharmacology",
+  "edition": 10,
+  "year": 2027,
+  "isbn": "978-0-18108-690-9",
+  "mrp": 1595,
+  "price": 1276,
+  "stock": 64,
+  "pages": 1010,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 492,
+  "tags": [
+   "featured",
+   "new"
+  ],
+  "cover": {
+   "c1": "#8C4A1E",
+   "c2": "#FBE3C0",
+   "motif": "wave"
+  },
+  "description": "Pharmacology for Students covers pharmacology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 10th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b07",
+  "title": "Concise Microbiology",
+  "author": "Dr. Sana Qureshi",
+  "publisher": "Meridian Health Books",
+  "category": "mbbs",
+  "subject": "Microbiology",
+  "edition": 5,
+  "year": 2027,
+  "isbn": "978-0-16105-670-2",
+  "mrp": 1295,
+  "price": 1036,
+  "stock": 22,
+  "pages": 860,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.3,
+  "ratings": 335,
+  "tags": [
+   "new",
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#1F4E4A",
+   "c2": "#B8E0D2",
+   "motif": "rings"
+  },
+  "description": "Concise Microbiology covers microbiology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 5th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b08",
+  "title": "Forensic Medicine Handbook",
+  "author": "Dr. Deepak Joshi",
+  "publisher": "Banyan Academic",
+  "category": "mbbs",
+  "subject": "Forensic Medicine",
+  "edition": 3,
+  "year": 2025,
+  "isbn": "978-0-80868-220-9",
+  "mrp": 895,
+  "price": 761,
+  "stock": 3,
+  "pages": 540,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.3,
+  "ratings": 1711,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#2C2C54",
+   "c2": "#F7B32B",
+   "motif": "stripes"
+  },
+  "description": "Forensic Medicine Handbook covers forensic medicine the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 3th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b09",
+  "title": "Community Medicine Simplified",
+  "author": "Dr. Priya Menon",
+  "publisher": "Cedar & Quill Medical",
+  "category": "mbbs",
+  "subject": "Community Medicine",
+  "edition": 8,
+  "year": 2026,
+  "isbn": "978-0-99391-285-1",
+  "mrp": 1195,
+  "price": 980,
+  "stock": 26,
+  "pages": 930,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.5,
+  "ratings": 1348,
+  "tags": [],
+  "cover": {
+   "c1": "#6B2737",
+   "c2": "#E8C1A0",
+   "motif": "grid"
+  },
+  "description": "Community Medicine Simplified covers community medicine the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 8th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b10",
+  "title": "Diseases of Ear, Nose & Throat",
+  "author": "Dr. Farhan Ali",
+  "publisher": "Indus Scholar Publishing",
+  "category": "mbbs",
+  "subject": "ENT",
+  "edition": 7,
+  "year": 2025,
+  "isbn": "978-0-34624-481-1",
+  "mrp": 995,
+  "price": 796,
+  "stock": 0,
+  "pages": 520,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.5,
+  "ratings": 168,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#114B5F",
+   "c2": "#E4FDE1",
+   "motif": "arc"
+  },
+  "description": "Diseases of Ear, Nose & Throat covers ent the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 7th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b11",
+  "title": "Practical Ophthalmology",
+  "author": "Dr. Neha Bansal",
+  "publisher": "Lotus Medical Press",
+  "category": "mbbs",
+  "subject": "Ophthalmology",
+  "edition": 6,
+  "year": 2026,
+  "isbn": "978-0-83972-161-9",
+  "mrp": 1095,
+  "price": 898,
+  "stock": 18,
+  "pages": 480,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.2,
+  "ratings": 1433,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#4A3F35",
+   "c2": "#E6B89C",
+   "motif": "dots"
+  },
+  "description": "Practical Ophthalmology covers ophthalmology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 6th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b12",
+  "title": "Principles of Internal Medicine",
+  "author": "Prof. S. Krishnan",
+  "publisher": "Meridian Health Books",
+  "category": "mbbs",
+  "subject": "Medicine",
+  "edition": 14,
+  "year": 2026,
+  "isbn": "978-0-79693-537-5",
+  "mrp": 2950,
+  "price": 2212,
+  "stock": 15,
+  "pages": 1480,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 968,
+  "tags": [
+   "featured",
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#0B3954",
+   "c2": "#FF6663",
+   "motif": "wave"
+  },
+  "description": "Principles of Internal Medicine covers medicine the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 14th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b13",
+  "title": "Bedside Surgery Companion",
+  "author": "Dr. Rajiv Khanna",
+  "publisher": "Banyan Academic",
+  "category": "mbbs",
+  "subject": "Surgery",
+  "edition": 5,
+  "year": 2026,
+  "isbn": "978-0-57393-406-3",
+  "mrp": 1695,
+  "price": 1356,
+  "stock": 20,
+  "pages": 760,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.7,
+  "ratings": 1471,
+  "tags": [
+   "featured",
+   "new"
+  ],
+  "cover": {
+   "c1": "#0E5E6F",
+   "c2": "#F2C14E",
+   "motif": "rings"
+  },
+  "description": "Bedside Surgery Companion covers surgery the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 5th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b14",
+  "title": "Obstetrics & Gynaecology Today",
+  "author": "Dr. Lata Deshmukh",
+  "publisher": "Cedar & Quill Medical",
+  "category": "mbbs",
+  "subject": "Obstetrics & Gynaecology",
+  "edition": 4,
+  "year": 2026,
+  "isbn": "978-0-41994-183-9",
+  "mrp": 2450,
+  "price": 2082,
+  "stock": 9,
+  "pages": 890,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.3,
+  "ratings": 1053,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#7A2E3B",
+   "c2": "#F4D6C6",
+   "motif": "stripes"
+  },
+  "description": "Obstetrics & Gynaecology Today covers obstetrics & gynaecology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 4th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b15",
+  "title": "Pediatrics at a Glance",
+  "author": "Dr. Anil Verma",
+  "publisher": "Indus Scholar Publishing",
+  "category": "mbbs",
+  "subject": "Pediatrics",
+  "edition": 3,
+  "year": 2026,
+  "isbn": "978-0-55020-846-7",
+  "mrp": 1350,
+  "price": 1080,
+  "stock": 30,
+  "pages": 610,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.3,
+  "ratings": 189,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#23395B",
+   "c2": "#9BD1E5",
+   "motif": "grid"
+  },
+  "description": "Pediatrics at a Glance covers pediatrics the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 3th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b16",
+  "title": "NEET-PG Rapid Review: All 19 Subjects",
+  "author": "Dr. Ishita Rao & Team",
+  "publisher": "Lotus Medical Press",
+  "category": "pg",
+  "subject": "NEET-PG",
+  "edition": 6,
+  "year": 2027,
+  "isbn": "978-0-25475-624-6",
+  "mrp": 3495,
+  "price": 2446,
+  "stock": 70,
+  "pages": 1680,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.2,
+  "ratings": 740,
+  "tags": [
+   "featured",
+   "new",
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#3E5641",
+   "c2": "#E9C46A",
+   "motif": "arc"
+  },
+  "description": "NEET-PG Rapid Review: All 19 Subjects covers neet-pg the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 6th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b17",
+  "title": "PG Medicine Q-Bank",
+  "author": "Dr. Manav Gill",
+  "publisher": "Meridian Health Books",
+  "category": "pg",
+  "subject": "NEET-PG",
+  "edition": 4,
+  "year": 2026,
+  "isbn": "978-0-29920-600-6",
+  "mrp": 1895,
+  "price": 1364,
+  "stock": 44,
+  "pages": 920,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.1,
+  "ratings": 1408,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#5B3A70",
+   "c2": "#F1E3F3",
+   "motif": "dots"
+  },
+  "description": "PG Medicine Q-Bank covers neet-pg the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 4th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b18",
+  "title": "Clinical Cases for PG Entrance",
+  "author": "Dr. Ritu Saxena",
+  "publisher": "Banyan Academic",
+  "category": "pg",
+  "subject": "INI-CET",
+  "edition": 2,
+  "year": 2026,
+  "isbn": "978-0-20173-882-8",
+  "mrp": 1295,
+  "price": 1010,
+  "stock": 0,
+  "pages": 460,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.5,
+  "ratings": 1832,
+  "tags": [],
+  "cover": {
+   "c1": "#8C4A1E",
+   "c2": "#FBE3C0",
+   "motif": "wave"
+  },
+  "description": "Clinical Cases for PG Entrance covers ini-cet the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 2th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b19",
+  "title": "Textbook of Oral Pathology",
+  "author": "Dr. Sneha Pillai",
+  "publisher": "Cedar & Quill Medical",
+  "category": "dental",
+  "subject": "Oral Pathology",
+  "edition": 5,
+  "year": 2026,
+  "isbn": "978-0-51123-448-5",
+  "mrp": 1650,
+  "price": 1353,
+  "stock": 14,
+  "pages": 700,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.5,
+  "ratings": 1227,
+  "tags": [
+   "featured"
+  ],
+  "cover": {
+   "c1": "#1F4E4A",
+   "c2": "#B8E0D2",
+   "motif": "rings"
+  },
+  "description": "Textbook of Oral Pathology covers oral pathology the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 5th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b20",
+  "title": "Operative Dentistry Essentials",
+  "author": "Dr. Karan Mehra",
+  "publisher": "Indus Scholar Publishing",
+  "category": "dental",
+  "subject": "Operative Dentistry",
+  "edition": 3,
+  "year": 2025,
+  "isbn": "978-0-69795-170-1",
+  "mrp": 1395,
+  "price": 1186,
+  "stock": 6,
+  "pages": 520,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.8,
+  "ratings": 1010,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#2C2C54",
+   "c2": "#F7B32B",
+   "motif": "stripes"
+  },
+  "description": "Operative Dentistry Essentials covers operative dentistry the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 3th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b21",
+  "title": "Orthodontics: Principles & Practice",
+  "author": "Dr. Aditi Kulkarni",
+  "publisher": "Lotus Medical Press",
+  "category": "dental",
+  "subject": "Orthodontics",
+  "edition": 4,
+  "year": 2026,
+  "isbn": "978-0-97051-166-0",
+  "mrp": 1795,
+  "price": 1436,
+  "stock": 11,
+  "pages": 640,
+  "binding": "Hardcover",
+  "language": "English",
+  "rating": 4.6,
+  "ratings": 674,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#6B2737",
+   "c2": "#E8C1A0",
+   "motif": "grid"
+  },
+  "description": "Orthodontics: Principles & Practice covers orthodontics the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 4th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b22",
+  "title": "Fundamentals of Nursing Care",
+  "author": "Sr. Mary Thomas",
+  "publisher": "Meridian Health Books",
+  "category": "nursing",
+  "subject": "Nursing Foundation",
+  "edition": 8,
+  "year": 2026,
+  "isbn": "978-0-94820-691-7",
+  "mrp": 795,
+  "price": 676,
+  "stock": 80,
+  "pages": 560,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.3,
+  "ratings": 830,
+  "tags": [
+   "featured",
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#114B5F",
+   "c2": "#E4FDE1",
+   "motif": "arc"
+  },
+  "description": "Fundamentals of Nursing Care covers nursing foundation the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 8th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b23",
+  "title": "Medical-Surgical Nursing",
+  "author": "Dr. Jaya Raman",
+  "publisher": "Banyan Academic",
+  "category": "nursing",
+  "subject": "Medical-Surgical Nursing",
+  "edition": 5,
+  "year": 2026,
+  "isbn": "978-0-97641-455-0",
+  "mrp": 1495,
+  "price": 1196,
+  "stock": 35,
+  "pages": 1100,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.8,
+  "ratings": 767,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#4A3F35",
+   "c2": "#E6B89C",
+   "motif": "dots"
+  },
+  "description": "Medical-Surgical Nursing covers medical-surgical nursing the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 5th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b24",
+  "title": "Midwifery & Obstetric Nursing",
+  "author": "Sr. Leena George",
+  "publisher": "Cedar & Quill Medical",
+  "category": "nursing",
+  "subject": "Midwifery",
+  "edition": 3,
+  "year": 2025,
+  "isbn": "978-0-32026-725-1",
+  "mrp": 895,
+  "price": 761,
+  "stock": 20,
+  "pages": 430,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 486,
+  "tags": [],
+  "cover": {
+   "c1": "#0B3954",
+   "c2": "#FF6663",
+   "motif": "wave"
+  },
+  "description": "Midwifery & Obstetric Nursing covers midwifery the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 3th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b25",
+  "title": "Pharmaceutics: Theory & Practice",
+  "author": "Dr. Nitin Agarwal",
+  "publisher": "Indus Scholar Publishing",
+  "category": "pharmacy",
+  "subject": "Pharmaceutics",
+  "edition": 4,
+  "year": 2026,
+  "isbn": "978-0-47674-232-3",
+  "mrp": 995,
+  "price": 846,
+  "stock": 25,
+  "pages": 610,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 1824,
+  "tags": [
+   "new"
+  ],
+  "cover": {
+   "c1": "#0E5E6F",
+   "c2": "#F2C14E",
+   "motif": "rings"
+  },
+  "description": "Pharmaceutics: Theory & Practice covers pharmaceutics the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 4th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b26",
+  "title": "Pharmacognosy Handbook",
+  "author": "Dr. Shalini Dubey",
+  "publisher": "Lotus Medical Press",
+  "category": "pharmacy",
+  "subject": "Pharmacognosy",
+  "edition": 3,
+  "year": 2025,
+  "isbn": "978-0-75078-182-2",
+  "mrp": 850,
+  "price": 748,
+  "stock": 15,
+  "pages": 480,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.4,
+  "ratings": 1165,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#7A2E3B",
+   "c2": "#F4D6C6",
+   "motif": "stripes"
+  },
+  "description": "Pharmacognosy Handbook covers pharmacognosy the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 3th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b27",
+  "title": "Exercise Therapy for Physiotherapists",
+  "author": "Dr. Varun Sood",
+  "publisher": "Meridian Health Books",
+  "category": "physio",
+  "subject": "Exercise Therapy",
+  "edition": 6,
+  "year": 2026,
+  "isbn": "978-0-46416-240-6",
+  "mrp": 1250,
+  "price": 1025,
+  "stock": 19,
+  "pages": 580,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.7,
+  "ratings": 610,
+  "tags": [
+   "featured",
+   "new"
+  ],
+  "cover": {
+   "c1": "#23395B",
+   "c2": "#9BD1E5",
+   "motif": "grid"
+  },
+  "description": "Exercise Therapy for Physiotherapists covers exercise therapy the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 6th edition is updated to the latest competency-based curriculum."
+ },
+ {
+  "id": "b28",
+  "title": "Orthopaedic Physiotherapy Guide",
+  "author": "Dr. Pooja Arora",
+  "publisher": "Banyan Academic",
+  "category": "physio",
+  "subject": "Orthopaedics",
+  "edition": 2,
+  "year": 2026,
+  "isbn": "978-0-64433-467-6",
+  "mrp": 1150,
+  "price": 978,
+  "stock": 4,
+  "pages": 450,
+  "binding": "Paperback",
+  "language": "English",
+  "rating": 4.8,
+  "ratings": 349,
+  "tags": [
+   "recommended"
+  ],
+  "cover": {
+   "c1": "#3E5641",
+   "c2": "#E9C46A",
+   "motif": "arc"
+  },
+  "description": "Orthopaedic Physiotherapy Guide covers orthopaedics the way it is taught and examined today: clear chapters, labelled diagrams, high-yield summary boxes and practice questions at the end of every unit. This 2th edition is updated to the latest competency-based curriculum."
+ }
+]

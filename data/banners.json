@@ -1,0 +1,26 @@
+[
+ {
+  "id": "pg",
+  "title": "NEET-PG 2027 prep",
+  "body": "Q-banks and rapid reviews, up to 30% off",
+  "cta": "Shop PG books",
+  "go": "/category/pg",
+  "tone": "teal"
+ },
+ {
+  "id": "first",
+  "title": "Your first order",
+  "body": "Use code FIRST100 for ₹100 off",
+  "cta": "Start browsing",
+  "go": "/search",
+  "tone": "amber"
+ },
+ {
+  "id": "ship",
+  "title": "Free delivery",
+  "body": "On orders above ₹999, anywhere in India",
+  "cta": "See new arrivals",
+  "go": "/search?tag=new",
+  "tone": "ink"
+ }
+]
